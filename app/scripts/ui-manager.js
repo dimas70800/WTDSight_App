@@ -52,7 +52,13 @@ function saveAllSettings() {
             drawCrosshair: drawCrosshairEl.checked,
             saveRefOnReload: saveRefOnReloadEl.checked,
             oldSelection: oldSelectionEl.checked,
-            sightsFolderPath: pathInput ? pathInput.value : ''
+            sightsFolderPath: pathInput ? pathInput.value : '',
+            atmosphereSettings: (typeof window.getSnowSettingsForSave === 'function')
+                ? window.getSnowSettingsForSave()
+                : undefined,
+            garlandSettings: (typeof window.getGarlandSettingsForSave === 'function')
+                ? window.getGarlandSettingsForSave()
+                : undefined
         };
 
         localStorage.setItem('wtdsight-settings', JSON.stringify(settings));
@@ -114,6 +120,13 @@ function applyAllSettings(settings) {
     const pathInput = document.getElementById('sightsFolderPathInput');
     if (pathInput) {
         pathInput.value = settings.sightsFolderPath || '';
+    }
+
+    if (typeof window.applyAtmosphereSettings === 'function') {
+        window.applyAtmosphereSettings(settings.atmosphereSettings);
+    }
+    if (typeof window.applyGarlandSettings === 'function') {
+        window.applyGarlandSettings(settings.garlandSettings);
     }
 }
 
@@ -387,6 +400,10 @@ document.querySelectorAll('.nav-static .tab-button').forEach(btn => {
         document.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
         this.classList.add('active');
         currentActiveTabId = targetId;
+        if (targetId !== 'reference') {
+            if (typeof cancelRefEditStroke === 'function') cancelRefEditStroke();
+            if (typeof canvas !== 'undefined') canvas.style.cursor = '';
+        }
 
         if (isPanelCollapsed) togglePanel(false);
 

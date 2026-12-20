@@ -716,6 +716,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (typeof abortCurrentEnhancement === 'function') abortCurrentEnhancement();
                 if (typeof referenceArray !== 'undefined' && typeof currentReference !== 'undefined') {
                     const ref = referenceArray[currentReference];
+                    if (typeof resetRefEditState === 'function') {
+                        resetRefEditState(ref);
+                    }
                     if (typeof revokeReferenceBlobs === 'function') {
                         revokeReferenceBlobs(ref);
                     }

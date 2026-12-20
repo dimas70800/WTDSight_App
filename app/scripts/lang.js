@@ -9,6 +9,16 @@ const ru =
     refOpacityTitleShared: "Непрозрачность картинки",
     refEnhanceBtn: "Улучшить фото",
     refEnhanceDone: "Уже улучшено",
+    refEditBtnText: "Редактировать изображение",
+    refEditResetBtnText: "Вернуть к оригиналу",
+    refEditResetConfirm: "Все изменения изображения будут сброшены к оригиналу, продолжить?",
+    refEditColorLabel: "Цвет",
+    refEditThicknessLabel: "Толщина",
+    refEditHardnessLabel: "Жесткость",
+    refEditToleranceLabel: "Чувствительность",
+    refEditAllColorsLabel: "Удалять цвет по всему фото",
+    refEditAntiAliasLabel: "Сглаживание краев",
+    refEditCorsError: "Невозможно редактировать это изображение из-за ограничений CORS сервера",
     exportButton: "Экспортировать прицел как .txt",
     exportButtonBlk: "Экспортировать прицел как .blk",
 
@@ -386,7 +396,7 @@ const ru =
     updaterBannerText: "Доступно обновление",
 
     eraserTitleText: "Ластик",
-    eraserDescription: "Проведите по холсту, чтобы стереть линии или четырёхугольники",
+    eraserDescription: "Проведите по холсту, чтобы стереть линии, четырёхугольники или текст",
     eraserThicknessLabel: "Толщина ластика",
 
     textColorLabel: "Цвет текста",
@@ -399,7 +409,39 @@ const ru =
     textPosX: "Положение X",
     textPosY: "Положение Y",
     textAlignInfo: "Выравнивание",
-    textHighlightInfo: "Подсветка"
+    textHighlightInfo: "Подсветка",
+
+    atmosphereTitleText: "Тематика:",
+    atmosphereOptStandard: "Стандартная",
+    atmosphereOptNewYear: "Новогодняя",
+    snowIntensityLabel: "Интенсивность снега",
+    snowOpacityLabel: "Непрозрачность",
+    snowWindLabel: "Ветер",
+    snowWindCalm: "Штиль",
+    snowWindRandomValue: "Случайное",
+    snowWindRandomLabel: "Случайное направление",
+    snowMeltLabel: "Таяние снега",
+    snowBottomDriftLabel: "Сугроб внизу",
+    snowClearBtn: "Убрать снег",
+    garlandEnabledLabel: "Гирлянда",
+    garlandDensityLabel: "Плотность",
+    garlandGlowLabel: "Яркость свечения",
+    garlandModeLabel: "Режим работы",
+    garlandModeCombination: "Смешанный",
+    garlandModeInWaves: "Волнами",
+    garlandModeSequential: "Последовательно",
+    garlandModeSloGlo: "Медленное свечение",
+    garlandModeChasing: "Вспышки",
+    garlandModeSlowFade: "Затухание",
+    garlandModeTwinkle: "Мерцание",
+    garlandModeSteady: "Постоянный свет",
+    garlandPaletteLabel: "Цветовая палитра",
+    garlandPalFour: "Простые цвета",
+    garlandPalVintage: "Классический винтаж",
+    garlandPalRetro: "Ретро",
+    garlandPalMulti: "Разноцветная",
+    garlandPalCustom: "Свой цвет",
+    garlandCustomColorLabel: "Цвет лампочек"
 };
 
 const en =
@@ -413,6 +455,16 @@ const en =
     refOpacityTitleShared: "Image opacity",
     refEnhanceBtn: "Enhance photo",
     refEnhanceDone: "Already enhanced",
+    refEditBtnText: "Edit image",
+    refEditResetBtnText: "Reset to original",
+    refEditResetConfirm: "All image edits will be reset to the original, continue?",
+    refEditColorLabel: "Color",
+    refEditThicknessLabel: "Thickness",
+    refEditHardnessLabel: "Hardness",
+    refEditToleranceLabel: "Tolerance",
+    refEditAllColorsLabel: "Delete matching color everywhere",
+    refEditAntiAliasLabel: "Anti-alias",
+    refEditCorsError: "Cannot edit this image due to server CORS restrictions",
     exportButton: "Export sight as .txt",
     exportButtonBlk: "Export sight as .blk",
 
@@ -791,7 +843,7 @@ const en =
     updaterBannerText: "Update available",
 
     eraserTitleText: "Eraser",
-    eraserDescription: "Drag across the canvas to erase lines or quads",
+    eraserDescription: "Drag across the canvas to erase lines, quads, or text",
     eraserThicknessLabel: "Eraser thickness",
 
     textColorLabel: "Text color",
@@ -804,7 +856,39 @@ const en =
     textPosX: "Position X",
     textPosY: "Position Y",
     textAlignInfo: "Align",
-    textHighlightInfo: "Highlight"
+    textHighlightInfo: "Highlight",
+
+    atmosphereTitleText: "Theme:",
+    atmosphereOptStandard: "Standard",
+    atmosphereOptNewYear: "New Year",
+    snowIntensityLabel: "Snow intensity",
+    snowOpacityLabel: "Opacity",
+    snowWindLabel: "Wind",
+    snowWindCalm: "Calm",
+    snowWindRandomValue: "Random",
+    snowWindRandomLabel: "Random direction",
+    snowMeltLabel: "Snow melting",
+    snowBottomDriftLabel: "Bottom snowdrift",
+    snowClearBtn: "Clear snow",
+    garlandEnabledLabel: "Garland",
+    garlandDensityLabel: "Density",
+    garlandGlowLabel: "Glow brightness",
+    garlandModeLabel: "Mode",
+    garlandModeCombination: "Mixed",
+    garlandModeInWaves: "In Waves",
+    garlandModeSequential: "Sequential",
+    garlandModeSloGlo: "Slo-Glo",
+    garlandModeChasing: "Flashes",
+    garlandModeSlowFade: "Slow Fade",
+    garlandModeTwinkle: "Twinkle",
+    garlandModeSteady: "Steady On",
+    garlandPaletteLabel: "Color palette",
+    garlandPalFour: "Simple colors",
+    garlandPalVintage: "Classic vintage",
+    garlandPalRetro: "Retro",
+    garlandPalMulti: "Multicolor",
+    garlandPalCustom: "Custom color",
+    garlandCustomColorLabel: "Bulb color"
 };
 
 const langDependent =
@@ -816,6 +900,14 @@ const langDependent =
         "shiftRefTitle",
         "refOpacityTitle",
         "refOpacityTitleShared",
+        "refEditBtnText",
+        "refEditResetBtnText",
+        "refEditColorLabel",
+        "refEditThicknessLabel",
+        "refEditHardnessLabel",
+        "refEditToleranceLabel",
+        "refEditAllColorsLabel",
+        "refEditAntiAliasLabel",
         "exportButton",
         "exportButtonBlk",
 
@@ -1110,7 +1202,36 @@ const langDependent =
         "eraserDescription",
         "eraserThicknessLabel",
         "textColorLabel",
-        "wtSpecialSymbolsTitle"
+        "wtSpecialSymbolsTitle",
+        "atmosphereTitleText",
+        "atmosphereOptStandard",
+        "atmosphereOptNewYear",
+        "snowIntensityLabel",
+        "snowOpacityLabel",
+        "snowWindLabel",
+        "snowWindRandomLabel",
+        "snowMeltLabel",
+        "snowBottomDriftLabel",
+        "snowClearBtn",
+        "garlandEnabledLabel",
+        "garlandDensityLabel",
+        "garlandGlowLabel",
+        "garlandModeLabel",
+        "garlandModeCombination",
+        "garlandModeInWaves",
+        "garlandModeSequential",
+        "garlandModeSloGlo",
+        "garlandModeChasing",
+        "garlandModeSlowFade",
+        "garlandModeTwinkle",
+        "garlandModeSteady",
+        "garlandPaletteLabel",
+        "garlandPalFour",
+        "garlandPalVintage",
+        "garlandPalRetro",
+        "garlandPalMulti",
+        "garlandPalCustom",
+        "garlandCustomColorLabel"
     ];
 
 function changeLang(to) {
@@ -1168,8 +1289,14 @@ function changeLang(to) {
     if (typeof updateRefEnhanceButtonState === 'function') {
         updateRefEnhanceButtonState();
     }
+    if (typeof updateRefEditUI === 'function') {
+        updateRefEditUI();
+    }
     if (typeof updateGDriveUI === 'function') {
         updateGDriveUI();
+    }
+    if (typeof window.updateSnowLanguage === 'function') {
+        window.updateSnowLanguage();
     }
 }
 
